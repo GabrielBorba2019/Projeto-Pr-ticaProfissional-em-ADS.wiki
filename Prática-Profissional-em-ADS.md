@@ -1,3 +1,56 @@
 ## PONTEZA
 ## Serviços de marido de aluguel
-**Aqui vai o textinho**
+**Requisitos Funcionais**
+* **RF01** – Contratante tem uma ferramenta de busca para encontrar o serviço
+desejado.
+
+* **RF02** – Contratante pode orçar o serviço a ser prestado de acordo com a
+demanda de trabalho específica.
+
+* **RF03** – Contratante pode encaminhar fotos e fazer demais especificações a
+partir de um formulário.
+
+* **RF04** – Contratado pode fornecer estimativa de duração do serviço.
+
+* **RF05** – Contratante e contratado podem negociar quem deve fornecer os
+materiais a serem usados no serviço.
+
+* **RF06** – Contratado pode escolher formas de pagamento que aceita.
+
+* **RF07** – Contratante escolhe forma de pagamento dentre as disponibilizadas pelo
+contratado
+
+* **RF08** – Contratante deve aceitar um contrato de serviços pré-estabelecido pela
+plataforma.
+
+* **RF09** – Contratado deve aceitar um contrato de serviços pré-estabelecidos pela
+plataforma.
+
+* **RF10** – Contratado marca quando o serviço for concluído.
+
+* **RF11** – Contratante marca quando o serviço for concluído.
+
+* **RF12** - Contratado efetua o pagamento após a execução do serviço, podendo ver reajustes ou não.
+
+* **RF13** – Contratante pode buscar um serviço de acordo com localização e
+reputação.
+
+* **RF14** – O contratante pode escrever uma avaliação do serviço prestado.
+
+* **RF15** - Contratado responde a uma pesquisa de satisfação após a execução do serviço
+
+* **RF16** - O administrador acompanha o progresso do serviço através de um DashBoard, que é atualizado de acordo com o Contratado.
+
+* **RF18**
+
+* **RF19** – O contratante pode ser PJ
+
+
+**Requisitos Não Funcionais**
+* RNF08 – O sistema deve estar disponível 99,99% do tempo.
+
+* **RNF09** – O sistema deve suportar 1000 usuários simultâneos com degradação
+de desempenho de no máximo 10% em qualquer operação.
+
+* **RNF10** - O sistema deve se adaptar a diferentes tamanhos de tela (responsivo).
+* d
