@@ -1,6 +1,6 @@
 ## PONTEZA
 ## Serviços de marido de aluguel
-**Requisitos Funcionais**
+## **Requisitos Funcionais**
 * **RF01** – Contratante tem uma ferramenta de busca para encontrar o serviço
 desejado.
 
@@ -37,20 +37,43 @@ reputação.
 
 * **RF14** – O contratante pode escrever uma avaliação do serviço prestado.
 
-* **RF15** - Contratado responde a uma pesquisa de satisfação após a execução do serviço
+* **RF15** – Contratado responde a uma pesquisa de satisfação após a execução do serviço
 
-* **RF16** - O administrador acompanha o progresso do serviço através de um DashBoard, que é atualizado de acordo com o Contratado.
+* **RF16** – O administrador acompanha o progresso do serviço através de um DashBoard, que é atualizado de acordo com o Contratado.
 
-* **RF18**
+* **RF17** – O contratante tem direito a 5 orçamentos gratuitos por serviço.
+
+* **RF18** – A taxa do marketplace é debitada automaticamente no ato do pagamento.
+
+* **RF19** – Na confirmação do serviço o contratado deve disponibilizar nome e foto de todos os prestadores de serviço que realizarão o trabalho. 
 
 * **RF19** – O contratante pode ser PJ
 
 
-**Requisitos Não Funcionais**
-* RNF08 – O sistema deve estar disponível 99,99% do tempo.
+## **Requisitos Não Funcionais**
+* **RNF01** – O sistema deve estar disponível 99,99% do tempo.
 
-* **RNF09** – O sistema deve suportar 1000 usuários simultâneos com degradação
+* **RNF02** – O sistema deve suportar 1000 usuários simultâneos com degradação
 de desempenho de no máximo 10% em qualquer operação.
 
-* **RNF10** - O sistema deve se adaptar a diferentes tamanhos de tela (responsivo).
-* d
+* **RNF03** – O sistema deve se adaptar a diferentes tamanhos de tela (responsivo).
+
+* **RNF04** – O sistema de garantir a segurança dos dados dos usuários.
+
+* **RNF05** – Uma requisição no sistema deve levar menos que 3s.
+
+* **RNF06** – O sistema não apresentará aos usuários quaisquer dados de cunho privativo.
+
+* **RNF07** – O sistema deve se comunicar com um banco de dados.
+
+## Regras de Négocio
+* **RNF07** – O sistema deve se comunicar com um banco de dados.
+* **RNF07** – O sistema deve se comunicar com um banco de dados.
+* **RNF07** – O sistema deve se comunicar com um banco de dados.
+* **RNF07** – O sistema deve se comunicar com um banco de dados.
+* **RNF07** – O sistema deve se comunicar com um banco de dados.
+* **RNF07** – O sistema deve se comunicar com um banco de dados.
+* **RNF07** – O sistema deve se comunicar com um banco de dados.
+* **RNF07** – O sistema deve se comunicar com um banco de dados.
+* **RNF07** – O sistema deve se comunicar com um banco de dados.
+* **RNF07** – O sistema deve se comunicar com um banco de dados.
