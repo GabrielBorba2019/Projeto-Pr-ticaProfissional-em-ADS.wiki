@@ -90,8 +90,7 @@ de desempenho de no máximo 10% em qualquer operação.
 * **RN11** – O Contratante pode solicitar até 5 orçamentos gratuitos.
 ## Modelo de Domínio 
 ## Diagrama de Caso de Uso
-![](https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/1#issue-741827226)
-https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/1#issue-741827226
+![Diagrama]((https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/1#issue-741827226))
 ## Diagramas de Sequência
 
 ### Fluxos de execução
