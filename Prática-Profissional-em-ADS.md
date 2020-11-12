@@ -89,3 +89,8 @@ de desempenho de no máximo 10% em qualquer operação.
 
 * **RN11** – O Contratante pode solicitar até 5 orçamentos gratuitos.
 
+## Diagrama de Caso de Uso
+
+## Diagramas de Sequência
+
+### Fluxos de execução
