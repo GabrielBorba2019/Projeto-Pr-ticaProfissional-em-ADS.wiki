@@ -67,13 +67,25 @@ de desempenho de no máximo 10% em qualquer operação.
 * **RNF07** – O sistema deve se comunicar com um banco de dados.
 
 ## Regras de Négocio
-* **RNF07** – O sistema deve se comunicar com um banco de dados.
-* **RNF07** – O sistema deve se comunicar com um banco de dados.
-* **RNF07** – O sistema deve se comunicar com um banco de dados.
-* **RNF07** – O sistema deve se comunicar com um banco de dados.
-* **RNF07** – O sistema deve se comunicar com um banco de dados.
-* **RNF07** – O sistema deve se comunicar com um banco de dados.
-* **RNF07** – O sistema deve se comunicar com um banco de dados.
-* **RNF07** – O sistema deve se comunicar com um banco de dados.
-* **RNF07** – O sistema deve se comunicar com um banco de dados.
-* **RNF07** – O sistema deve se comunicar com um banco de dados.
+* **RN01** – O cliente somente poderá se afiliar, caso forneça todas as informações obrigatórias.
+
+* **RN02** – Cliente confirma o cadastramento através do link.
+
+* **RN03** – Deve ser afiliado.
+
+* **RN04** – O Serviço só poderá ser contratado após a confirmação de Afiliação.
+
+* **RN05** – O Serviço só poderá contratado apôs a confirmação do orçamento.
+
+* **RN06** – O Serviço só pode ser agendando em horários disponíveis na agenda do Contratado.
+
+* **RN07** – Um orçamento é válido por até 3 dias a partir da data de requisição.
+
+* **RN08** – O prestador de serviço tem até 24h para disponibilizar um orçamento solicitado.
+
+* **RN09** – A nota que o contratante dá ao serviço contratado vai de 1 a 5.
+
+* **RN10** – A página do prestador de serviço tem as avaliações de seus últimos 5 serviços em sua página.
+
+* **RN11** – O Contratante pode solicitar até 5 orçamentos gratuitos.
+
