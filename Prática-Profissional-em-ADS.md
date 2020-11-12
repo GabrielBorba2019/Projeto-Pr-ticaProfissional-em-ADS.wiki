@@ -88,9 +88,9 @@ de desempenho de no máximo 10% em qualquer operação.
 * **RN10** – A página do prestador de serviço tem as avaliações de seus últimos 5 serviços em sua página.
 
 * **RN11** – O Contratante pode solicitar até 5 orçamentos gratuitos.
-
+## Modelo de Domínio 
 ## Diagrama de Caso de Uso
-
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/1#issue-741827226
 ## Diagramas de Sequência
 
 ### Fluxos de execução
