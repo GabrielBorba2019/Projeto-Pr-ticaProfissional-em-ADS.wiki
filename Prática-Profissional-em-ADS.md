@@ -114,13 +114,57 @@ https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/9#
 https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/10#issue-741881051
 
 ### Fluxo de execução#4
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/11#issue-742690201
 
 ### Diagrama de Sequência#4
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/12#issue-742690719
 
 ### Fluxo de execução#5
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/13#issue-742692421
 
 ### Diagrama de Sequência#5
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/14#issue-742692883
 
 ### Fluxo de execução#6
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/15#issue-742717174
 
 ### Diagrama de Sequência#6
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/16#issue-742720031
+
+### Fluxo de execução#7
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/17#issue-742720450
+
+### Diagrama de Sequência#7
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/18#issue-742720886
+
+## Diagrama de Caso de Uso (Contratado)
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/2#issue-741829871
+
+### Fluxo de execução#8
+
+### Diagrama de Sequência#8
+
+### Fluxo de execução#9
+
+### Diagrama de Sequência#9
+
+### Fluxo de execução#10
+
+### Diagrama de Sequência#10
+
+### Fluxo de execução#11
+
+### Diagrama de Sequência#11
+
+### Fluxo de execução#12
+
+### Diagrama de Sequência#12
+
+### Fluxo de execução#13
+
+### Diagrama de Sequência#13
+
+### Fluxo de execução#14
+
+### Diagrama de Sequência#08
+
