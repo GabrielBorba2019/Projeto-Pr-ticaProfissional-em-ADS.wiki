@@ -88,10 +88,39 @@ de desempenho de no máximo 10% em qualquer operação.
 * **RN10** – A página do prestador de serviço tem as avaliações de seus últimos 5 serviços em sua página.
 
 * **RN11** – O Contratante pode solicitar até 5 orçamentos gratuitos.
+
 ## Modelo de Domínio 
-## Diagrama de Caso de Uso
+
+## Diagrama de Caso de Uso (Contratante)
 ![UC01](https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/4#issue-741837008)
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/1#issue-741827226
 
-## Diagramas de Sequência
+### Fluxos de execução#1
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/5#issue-741878553
 
-### Fluxos de execução
+### Diagramas de Sequência#1
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/6#issue-741878907
+
+### Fluxo de execução#2
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/7#issue-741880015
+
+### Diagrama de Sequência#2
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/8#issue-741880387
+
+### Fluxo de execução#3
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/9#issue-741880834
+
+### Diagrama de Sequência#3
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/10#issue-741881051
+
+### Fluxo de execução#4
+
+### Diagrama de Sequência#4
+
+### Fluxo de execução#5
+
+### Diagrama de Sequência#5
+
+### Fluxo de execução#6
+
+### Diagrama de Sequência#6
