@@ -89,6 +89,21 @@ de desempenho de no máximo 10% em qualquer operação.
 
 * **RN11** – O Contratante pode solicitar até 5 orçamentos gratuitos.
 
+* **RN12** – O administrador poderá visualizar dados semanais, mensais e anuais a partir de um relatório.
+
+* **RN13** – O administrador não poderá interferir nos valores dos serviços propostos.
+
+* **RN14** – A aprovação dos serviços somente será realizada se o serviço estiver no escopo da plataforma.
+
+* **RN15** – Caso a contratada selecione um serviço adicional a plataforma, após cadastro, o administrador deve avaliar a qualidade dos serviços já prestados.
+
+* **RN16** – A aprovação dos serviços somente será realizada se o serviço estiver no escopo da plataforma.
+
+* **RN17** – A justificativa será aceita se realmente houver alguma discrepância do serviço acordado.
+
+* **RN18** – A justificativa será aceita se houver de acordo do cliente.
+
+
 ## Modelo de Domínio 
 
 ## Diagrama de Caso de Uso (Contratante)
@@ -141,30 +156,60 @@ https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/18
 https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/2#issue-741829871
 
 ### Fluxo de execução#8
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/19#issue-742726235
 
 ### Diagrama de Sequência#8
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/20#issue-742726572
 
 ### Fluxo de execução#9
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/21#issue-742727058
 
 ### Diagrama de Sequência#9
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/22#issue-742727303
 
 ### Fluxo de execução#10
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/23#issue-742727672
 
 ### Diagrama de Sequência#10
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/24#issue-742727923
 
 ### Fluxo de execução#11
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/25#issue-742728226
 
 ### Diagrama de Sequência#11
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/26#issue-742729880
 
 ### Fluxo de execução#12
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/27#issue-742730238
 
 ### Diagrama de Sequência#12
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/28#issue-742730509
 
 ### Fluxo de execução#13
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/29#issue-742730902
 
 ### Diagrama de Sequência#13
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/30#issue-742731564
+
+## Diagrama de Caso de Uso (Administrador)
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/3#issue-741830158
 
 ### Fluxo de execução#14
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/31#issue-742735835
 
-### Diagrama de Sequência#08
+### Diagrama de Sequência#14
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/32#issue-742736104
+
+### Fluxo de execução#15
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/33#issue-742737059
+
+### Diagrama de Sequência#15
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/34#issue-742738131
+
+### Fluxo de execução#16
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/35#issue-742739606
+
+### Diagrama de Sequência#16
+https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/36
+
 
