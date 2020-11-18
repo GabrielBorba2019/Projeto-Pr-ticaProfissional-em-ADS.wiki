@@ -107,7 +107,8 @@ de desempenho de no máximo 10% em qualquer operação.
 ## Modelo de Domínio 
 
 ## Diagrama de Caso de Uso (Contratante)
-![UC01](https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/4#issue-741837008)
+![CasodeUso01](https://user-images.githubusercontent.com/54124223/98982229-c972c580-24fd-11eb-81e9-ca47bdb3920e.jpeg)
+
 https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/1#issue-741827226
 
 ### Fluxos de execução#1
