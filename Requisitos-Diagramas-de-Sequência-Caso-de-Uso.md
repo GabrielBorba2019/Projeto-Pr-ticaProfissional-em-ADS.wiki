@@ -113,36 +113,40 @@ de desempenho de no máximo 10% em qualquer operação.
 ### Fluxos de execução#1
 ![image](https://user-images.githubusercontent.com/54124223/98988372-53269100-2506-11eb-9424-c356660ac99c.png)
 
-https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/5#issue-741878553
+
 
 ### Diagramas de Sequência#1
 ![image](https://user-images.githubusercontent.com/54124223/98988446-718c8c80-2506-11eb-92ce-6f46ee439fc1.png)
 
-https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/6#issue-741878907
+
 
 ### Fluxo de execução#2
-https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/7#issue-741880015
+![image](https://user-images.githubusercontent.com/54124223/98988628-ad275680-2506-11eb-89ab-76eec17e68a4.png)
 
 ### Diagrama de Sequência#2
-https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/8#issue-741880387
+![image](https://user-images.githubusercontent.com/54124223/98988678-c16b5380-2506-11eb-9ad6-2d72df4133c6.png)
+
 
 ### Fluxo de execução#3
-https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/9#issue-741880834
+![image](https://user-images.githubusercontent.com/54124223/98988751-dd6ef500-2506-11eb-9211-1667f71bc8f8.png)
+
 
 ### Diagrama de Sequência#3
-https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/10#issue-741881051
+![image](https://user-images.githubusercontent.com/54124223/98988796-ee1f6b00-2506-11eb-81bf-c0300bb054ca.png)
 
 ### Fluxo de execução#4
-https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/11#issue-742690201
+![image](https://user-images.githubusercontent.com/54124223/99110439-25eee700-25c9-11eb-80c9-ec164eb97206.png)
 
 ### Diagrama de Sequência#4
-https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/12#issue-742690719
+![image](https://user-images.githubusercontent.com/54124223/99107949-60568500-25c5-11eb-8616-303950fd24e1.png)
 
 ### Fluxo de execução#5
-https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/13#issue-742692421
+![image](https://user-images.githubusercontent.com/54124223/99107949-60568500-25c5-11eb-8616-303950fd24e1.png)
+
 
 ### Diagrama de Sequência#5
-https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/14#issue-742692883
+
+
 
 ### Fluxo de execução#6
 https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/15#issue-742717174
