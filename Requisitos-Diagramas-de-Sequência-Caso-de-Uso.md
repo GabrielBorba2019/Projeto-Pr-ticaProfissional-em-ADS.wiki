@@ -141,8 +141,7 @@ de desempenho de no máximo 10% em qualquer operação.
 ![image](https://user-images.githubusercontent.com/54124223/99107949-60568500-25c5-11eb-8616-303950fd24e1.png)
 
 ### Fluxo de execução#5
-![image](https://user-images.githubusercontent.com/54124223/99107949-60568500-25c5-11eb-8616-303950fd24e1.png)
-
+![image](https://user-images.githubusercontent.com/54124223/99110508-3ef79800-25c9-11eb-9b2a-386b01734893.png)
 
 ### Diagrama de Sequência#5
 ![image](https://user-images.githubusercontent.com/54124223/99107949-60568500-25c5-11eb-8616-303950fd24e1.png)
@@ -218,6 +217,6 @@ de desempenho de no máximo 10% em qualquer operação.
 ![image](https://user-images.githubusercontent.com/54124223/99113953-d1e70100-25ce-11eb-98d0-b5debdc49ef5.png)
 
 ### Diagrama de Sequência#16
-https://github.com/GabrielBorba2019/Projeto-Pr-ticaProfissional-em-ADS/issues/36
+![image](https://user-images.githubusercontent.com/54124223/99114005-e5926780-25ce-11eb-8484-9de16b91bd6b.png)
 
 
